@@ -1,0 +1,11 @@
+/*
+ * Main stylesheet — imports Tailwind CSS v4.
+ *
+ * In Tailwind v4, you don't need a tailwind.config.js file. Just this one
+ * import gives you access to all of Tailwind's utility classes (like
+ * "flex", "bg-gray-950", "text-white", etc.) directly in your JSX.
+ *
+ * Tailwind works by scanning your source files for class names and generating
+ * only the CSS you actually use — so the final bundle stays small.
+ */
+@import "tailwindcss";
